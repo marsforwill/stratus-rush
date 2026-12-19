@@ -1,0 +1,64 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/package.json",
+      "line": 24,
+      "offset": 12,
+      "length": 8,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Vulnerable declared dependency",
+        "id": "VulnerableLibrariesLocal",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/package.json"
+      },
+      "highlighted_element": "\"^6.1.0\"",
+      "language": "JSON",
+      "description": "\u003chtml\u003e\u003cbody\u003e Provides transitive vulnerable dependency npm:picomatch:4.0.7 \u003cul\u003e\u003cli\u003e\u003ca href\u003d\"https://www.mend.io/vulnerability-database/CVE-2026-112366?utm_source\u003dJetbrains\"\u003eCVE-2026-112366\u003c/a\u003e 7.5 Insufficient Information \u003c/li\u003e\u003cli\u003e\u003ca href\u003d\"https://www.mend.io/vulnerability-database/CVE-2026-138148?utm_source\u003dJetbrains\"\u003eCVE-2026-138148\u003c/a\u003e 5.3 Insufficient Information \u003c/li\u003e\u003c/ul\u003e Results powered by \u003ca href\u003d\"https://www.mend.io/jetbrains-lp/?utm_source\u003dJetBrains\"\u003eMend.io\u003c/a\u003e\u003c/body\u003e \u003c/html\u003e"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/package.json",
+      "line": 25,
+      "offset": 14,
+      "length": 8,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Vulnerable declared dependency",
+        "id": "VulnerableLibrariesLocal",
+        "severity": "WEAK WARNING",
+        "attribute_key": "INFO_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/package.json"
+      },
+      "highlighted_element": "\"^3.0.5\"",
+      "language": "JSON",
+      "description": "\u003chtml\u003e\u003cbody\u003e Dependency npm:vitest:3.2.7 is vulnerable \u003cul\u003e\u003cli\u003e\u003ca href\u003d\"https://www.mend.io/vulnerability-database/CVE-2026-84373?utm_source\u003dJetbrains\"\u003eCVE-2026-84373\u003c/a\u003e 5.9 Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock \u003c/li\u003e\u003c/ul\u003e Results powered by \u003ca href\u003d\"https://www.mend.io/jetbrains-lp/?utm_source\u003dJetBrains\"\u003eMend.io\u003c/a\u003e\u003c/body\u003e \u003c/html\u003e"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/package.json",
+      "line": 25,
+      "offset": 14,
+      "length": 8,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Vulnerable declared dependency",
+        "id": "VulnerableLibrariesLocal",
+        "severity": "WEAK WARNING",
+        "attribute_key": "INFO_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/package.json"
+      },
+      "highlighted_element": "\"^3.0.5\"",
+      "language": "JSON",
+      "description": "\u003chtml\u003e\u003cbody\u003e Provides transitive vulnerable dependency npm:picomatch:4.0.7 \u003cul\u003e\u003cli\u003e\u003ca href\u003d\"https://www.mend.io/vulnerability-database/CVE-2026-112366?utm_source\u003dJetbrains\"\u003eCVE-2026-112366\u003c/a\u003e 7.5 Insufficient Information \u003c/li\u003e\u003cli\u003e\u003ca href\u003d\"https://www.mend.io/vulnerability-database/CVE-2026-138148?utm_source\u003dJetbrains\"\u003eCVE-2026-138148\u003c/a\u003e 5.3 Insufficient Information \u003c/li\u003e\u003c/ul\u003e Results powered by \u003ca href\u003d\"https://www.mend.io/jetbrains-lp/?utm_source\u003dJetBrains\"\u003eMend.io\u003c/a\u003e\u003c/body\u003e \u003c/html\u003e"
+    }
+  ]
+}

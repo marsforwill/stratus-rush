@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/src/engine/simulation.ts",
+      "line": 499,
+      "offset": 12,
+      "length": 1,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Unused assignment",
+        "id": "JSUnusedAssignment",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/src/engine/simulation.ts"
+      },
+      "highlighted_element": "0",
+      "language": "TypeScript",
+      "description": "Variable initializer is redundant #loc"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/src/engine/simulation.ts",
+      "line": 500,
+      "offset": 12,
+      "length": 1,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Unused assignment",
+        "id": "JSUnusedAssignment",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/src/engine/simulation.ts"
+      },
+      "highlighted_element": "0",
+      "language": "TypeScript",
+      "description": "Variable initializer is redundant #loc"
+    }
+  ]
+}

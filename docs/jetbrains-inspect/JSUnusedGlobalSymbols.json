@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/src/audio/sound.ts",
+      "line": 13,
+      "offset": 9,
+      "length": 7,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/src/audio/sound.ts"
+      },
+      "highlighted_element": "isMuted",
+      "language": "JavaScript",
+      "description": "Unused method isMuted"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/src/engine/types.ts",
+      "line": 6,
+      "offset": 17,
+      "length": 4,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/src/engine/types.ts"
+      },
+      "highlighted_element": "Vec2",
+      "language": "JavaScript",
+      "description": "Unused interface Vec2"
+    }
+  ]
+}

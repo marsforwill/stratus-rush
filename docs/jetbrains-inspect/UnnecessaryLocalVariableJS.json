@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/src/render/canvasRenderer.ts",
+      "line": 50,
+      "offset": 8,
+      "length": 11,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Redundant local variable",
+        "id": "UnnecessaryLocalVariableJS",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/src/render/canvasRenderer.ts"
+      },
+      "highlighted_element": "borderColor",
+      "language": "JavaScript",
+      "description": "\u003chtml\u003eLocal variable \u003ccode\u003e\u003cspan style\u003d\"color:#458383;\"\u003eborderColor\u003c/span\u003e\u003c/code\u003e is redundant\u003c/html\u003e"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/src/render/canvasRenderer.ts",
+      "line": 105,
+      "offset": 12,
+      "length": 5,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Redundant local variable",
+        "id": "UnnecessaryLocalVariableJS",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/src/render/canvasRenderer.ts"
+      },
+      "highlighted_element": "alpha",
+      "language": "JavaScript",
+      "description": "\u003chtml\u003eLocal variable \u003ccode\u003e\u003cspan style\u003d\"color:#458383;\"\u003ealpha\u003c/span\u003e\u003c/code\u003e is redundant\u003c/html\u003e"
+    }
+  ]
+}

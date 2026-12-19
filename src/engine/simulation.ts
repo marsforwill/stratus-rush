@@ -287,25 +287,10 @@ export class StratusEngine {
       this.triggerOverdrive();
     }
 
-    if (this.player.overdriveActiveTimer > 0) {
-      this.player.overdriveActiveTimer = Math.max(0, this.player.overdriveActiveTimer - dt);
-      this.timeScale = this.player.overdriveActiveTimer > 0 ? OVERDRIVE_TIME_SCALE : 1;
-    } else {
-      this.timeScale = 1;
-    }
-
-    if (this.player.overdriveCooldown > 0) {
-      this.player.overdriveCooldown = Math.max(0, this.player.overdriveCooldown - dt);
-    }
+    this.tickOverdriveTimers(dt, OVERDRIVE_PASSIVE_CHARGE_PER_SEC);
     if (this.player.invulnTimer > 0) {
       this.player.invulnTimer = Math.max(0, this.player.invulnTimer - dt);
     }
-
-    this.player.overdriveCharge = clamp(
-      this.player.overdriveCharge + OVERDRIVE_PASSIVE_CHARGE_PER_SEC * dt,
-      0,
-      100
-    );
 
     if (this.combo > 1) {
       this.comboTimer -= dt;
@@ -331,6 +316,20 @@ export class StratusEngine {
       this.triggerOverdrive();
     }
 
+    this.tickOverdriveTimers(dt, OVERDRIVE_PASSIVE_CHARGE_PER_SEC * 2);
+
+    const worldDt = dt * this.timeScale;
+    this.updatePlayerMovement(dt, aiInput);
+    this.updateSpawners(worldDt);
+    this.updateShards(worldDt, false);
+    this.updateHazards(worldDt, false);
+    this.updateLasers(worldDt, false);
+    this.updateVisualFx(dt);
+  }
+
+
+  /** Shared overdrive/cooldown/charge tick used by play + attract (deduped after IntelliJ DuplicateCode). */
+  private tickOverdriveTimers(dt: number, chargePerSec: number): void {
     if (this.player.overdriveActiveTimer > 0) {
       this.player.overdriveActiveTimer = Math.max(0, this.player.overdriveActiveTimer - dt);
       this.timeScale = this.player.overdriveActiveTimer > 0 ? OVERDRIVE_TIME_SCALE : 1;
@@ -341,18 +340,10 @@ export class StratusEngine {
       this.player.overdriveCooldown = Math.max(0, this.player.overdriveCooldown - dt);
     }
     this.player.overdriveCharge = clamp(
-      this.player.overdriveCharge + OVERDRIVE_PASSIVE_CHARGE_PER_SEC * 2 * dt,
+      this.player.overdriveCharge + chargePerSec * dt,
       0,
       100
     );
-
-    const worldDt = dt * this.timeScale;
-    this.updatePlayerMovement(dt, aiInput);
-    this.updateSpawners(worldDt);
-    this.updateShards(worldDt, false);
-    this.updateHazards(worldDt, false);
-    this.updateLasers(worldDt, false);
-    this.updateVisualFx(dt);
   }
 
   private computeAutopilotInput(): InputState {
@@ -496,8 +487,8 @@ export class StratusEngine {
 
   public spawnHazard(phase: GamePhase): HazardOrb {
     const edge = this.rng.int(0, 3);
-    let x = 0;
-    let y = 0;
+    let x: number;
+    let y: number;
     if (edge === 0) {
       x = this.rng.range(60, ARENA_WIDTH - 60); y = -24;
     } else if (edge === 1) {

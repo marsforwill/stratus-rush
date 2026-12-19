@@ -1,0 +1,104 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md",
+      "line": 15,
+      "offset": 339,
+      "length": 2,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Grammar",
+        "id": "GrazieInspection",
+        "severity": "GRAMMAR_ERROR",
+        "attribute_key": "GRAMMAR_ERROR"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md"
+      },
+      "highlighted_element": "an",
+      "language": "Markdown",
+      "description": "Use a instead of \u0027an\u0027 if the following word doesn\u0027t start with a vowel sound, e.g. \u0027a sentence\u0027, \u0027a university\u0027."
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md",
+      "line": 15,
+      "offset": 480,
+      "length": 10,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Grammar",
+        "id": "GrazieInspection",
+        "severity": "GRAMMAR_ERROR",
+        "attribute_key": "GRAMMAR_ERROR"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md"
+      },
+      "highlighted_element": "crossfire.",
+      "language": "Markdown",
+      "description": "Long sentences (51 words here) are harder to read, according to the research; consider splitting"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md",
+      "line": 28,
+      "offset": 163,
+      "length": 10,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Grammar",
+        "id": "GrazieInspection",
+        "severity": "GRAMMAR_ERROR",
+        "attribute_key": "GRAMMAR_ERROR"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md"
+      },
+      "highlighted_element": "Score Card",
+      "language": "Markdown",
+      "description": "The noun scorecard is spelled as one word."
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md",
+      "line": 46,
+      "offset": 188,
+      "length": 7,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Grammar",
+        "id": "GrazieInspection",
+        "severity": "GRAMMAR_ERROR",
+        "attribute_key": "GRAMMAR_ERROR"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md"
+      },
+      "highlighted_element": "slow-mo",
+      "language": "Markdown",
+      "description": "Did you mean the noun or adjective slo-mo (\u003d slow motion)?"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md",
+      "line": 47,
+      "offset": 110,
+      "length": 10,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Grammar",
+        "id": "GrazieInspection",
+        "severity": "GRAMMAR_ERROR",
+        "attribute_key": "GRAMMAR_ERROR"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/DEVPOST_SUBMISSION_DRAFT.md"
+      },
+      "highlighted_element": "Score Card",
+      "language": "Markdown",
+      "description": "The noun scorecard is spelled as one word."
+    }
+  ]
+}

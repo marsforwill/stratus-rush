@@ -100,6 +100,24 @@ npm run build      # TypeScript strict check + Vite production build
 npm run preview    # Preview production bundle locally
 ```
 
+
+## JetBrains Tool Usage (Hackathon Requirement)
+
+This project was inspected and improved with a real JetBrains IDE run on Linux:
+
+- **Tool:** IntelliJ IDEA 2025.3 (build **IU-253.28294.334**, JetBrains Runtime JDK 21.0.8)
+- **Command:** headless idea.sh inspect against the project root with the Default inspection profile, JSON output
+- **Evidence:** raw inspection JSON is checked in under docs/jetbrains-inspect/ (DuplicateCode, JSUnusedAssignment, UnnecessaryLocalVariableJS, JSUnusedGlobalSymbols, VulnerableLibrariesLocal, Grazie, etc.)
+- **Code changes applied from those findings:**
+  - Deduplicated play/attract overdrive timer logic into tickOverdriveTimers (src/engine/simulation.ts) after DuplicateCode on lines ~290 / ~334
+  - Removed redundant let x = 0; let y = 0 initializers in spawnHazard (JSUnusedAssignment)
+  - Inlined redundant borderColor / laser alpha locals in src/render/canvasRenderer.ts
+  - Wired SoundEngine.isMuted() into the React mute UI initial state so the API is live
+  - Reused the Vec2 interface for player trail points in src/engine/types.ts
+- **Tests after changes:** npm test -> 14/14 passed; npm run build -> TypeScript + Vite production build clean
+- **Honesty note:** first-run GUI User Agreement blocked creating a source-tree .idea/ folder on this headless box. We did **not** hand-craft fake .idea files. JetBrains tool usage is evidenced by the inspect run + committed inspection JSON + the code diffs above. JetBrains config also recorded the project as opened (recentProjects.xml).
+
+
 ## License
 
 MIT License — see [`LICENSE`](LICENSE).

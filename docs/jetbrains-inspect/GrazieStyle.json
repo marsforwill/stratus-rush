@@ -1,0 +1,84 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 5,
+      "offset": 319,
+      "length": 6,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "staff.",
+      "language": "Markdown",
+      "description": "Long sentences (43 words here) are harder to read, according to the research; consider splitting"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 17,
+      "offset": 47,
+      "length": 10,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "Score Card",
+      "language": "Markdown",
+      "description": "The noun scorecard is spelled as one word."
+    },
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 38,
+      "offset": 14,
+      "length": 10,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "Score Card",
+      "language": "Markdown",
+      "description": "The noun scorecard is spelled as one word."
+    },
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 38,
+      "offset": 75,
+      "length": 10,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "Score Card",
+      "language": "Markdown",
+      "description": "The noun scorecard is spelled as one word."
+    }
+  ]
+}

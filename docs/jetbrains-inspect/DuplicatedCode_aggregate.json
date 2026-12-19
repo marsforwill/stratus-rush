@@ -1,0 +1,18 @@
+{
+  "problems": [
+    [
+      {
+        "file": "file://$PROJECT_DIR$/src/engine/simulation.ts",
+        "line": 290,
+        "start": 8901,
+        "end": 9309
+      },
+      {
+        "file": "file://$PROJECT_DIR$/src/engine/simulation.ts",
+        "line": 334,
+        "start": 10229,
+        "end": 10636
+      }
+    ]
+  ]
+}

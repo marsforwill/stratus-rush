@@ -1,0 +1,24 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 45,
+      "offset": 0,
+      "length": 487,
+      "module": "cloud9-jetbrains-minigame",
+      "problem_class": {
+        "name": "Incorrect table formatting",
+        "id": "MarkdownIncorrectTableFormatting",
+        "severity": "WEAK WARNING",
+        "attribute_key": "INFO_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "| Action | Desktop Keyboard | Mouse / Touchscreen Kiosk | | :--- | :--- | :--- | | **Start / Play Ag...",
+      "language": "Markdown",
+      "description": "Table is not correctly formatted"
+    }
+  ]
+}

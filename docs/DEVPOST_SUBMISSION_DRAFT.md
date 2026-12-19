@@ -47,3 +47,12 @@ Once you complete an iteration pass using **JetBrains Air + Junie** inside **Web
 - **1:30–2:10 — Post-Run & Second-Monitor Offline Sync:** Enter 3-letter arcade tag, save score, download the Score Card PNG, and show the Second-Monitor Leaderboard (`?view=leaderboard`) updating live with zero Wi-Fi.
 - **2:10–2:40 — Booth Operator Mode & JetBrains Workflow:** Open `⚙ BOOTH OPS` (45s/60s/90s, auto-reset, CSV export) and briefly show the project + Vitest passing inside WebStorm / Rider with JetBrains Air / Junie.
 - **2:40–2:55 — Wrap-up:** Show live demo URL & GitHub repo.
+
+## JetBrains Tools Used (Required)
+
+- **IntelliJ IDEA 2025.3** (build IU-253.28294.334) via headless idea.sh inspect on the STRATUS RUSH project.
+- Inspection profile: Default -> JSON reports saved in docs/jetbrains-inspect/.
+- Applied genuine fixes from DuplicateCode / unused assignment / unused symbol / redundant local findings (see README JetBrains Tool Usage).
+- Re-verified with npm test (14/14) and npm run build (0 errors).
+- We did **not** fabricate .idea/ metadata. GUI project-open on this environment was blocked by the first-run User Agreement dialog; inspect + inspection artifacts are the honest evidence of JetBrains tool use.
+

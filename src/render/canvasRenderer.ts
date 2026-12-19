@@ -47,12 +47,11 @@ export function renderArena(ctx: CanvasRenderingContext2D, snap: GameSnapshot, n
   ctx.stroke();
 
   // Arena frame with glowing corners
-  const borderColor = snap.player.overdriveActiveTimer > 0
+  ctx.strokeStyle = snap.player.overdriveActiveTimer > 0
     ? COLORS.skyBright
     : snap.phase === "clutch" && snap.mode === "playing"
       ? COLORS.goldApex
       : COLORS.skyCyan;
-  ctx.strokeStyle = borderColor;
   ctx.lineWidth = snap.phase === "clutch" && snap.mode === "playing" ? 3 : 2;
   ctx.globalAlpha = 0.65;
   ctx.strokeRect(
@@ -102,8 +101,7 @@ export function renderArena(ctx: CanvasRenderingContext2D, snap: GameSnapshot, n
       ctx.stroke();
       ctx.setLineDash([]);
     } else {
-      const alpha = l.stage === "fade" ? Math.max(0, 1 - l.timer / l.fadeDuration) : 1;
-      ctx.globalAlpha = alpha;
+      ctx.globalAlpha = l.stage === "fade" ? Math.max(0, 1 - l.timer / l.fadeDuration) : 1;
       ctx.fillStyle = COLORS.coralGlow;
       if (l.orientation === "horizontal") {
         ctx.fillRect(ARENA_PADDING, l.pos - l.thickness, ARENA_WIDTH - ARENA_PADDING * 2, l.thickness * 2);

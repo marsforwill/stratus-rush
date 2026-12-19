@@ -21,7 +21,7 @@ export interface PlayerState {
   overdriveCharge: number;
   overdriveActiveTimer: number;
   overdriveCooldown: number;
-  trail: Array<{ x: number; y: number; alpha: number }>;
+  trail: Array<Vec2 & { alpha: number }>;
 }
 
 export type ShardKind = "sky" | "apex";

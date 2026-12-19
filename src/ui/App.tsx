@@ -25,7 +25,7 @@ export function App() {
   const channelRef = useRef<BroadcastChannel | null>(null);
 
   const [mode, setMode] = useState<GameMode>("attract");
-  const [muted, setMuted] = useState(false);
+  const [muted, setMuted] = useState(() => soundRef.current.isMuted());
   const [overdriveReady, setOverdriveReady] = useState(false);
   const [config, setConfig] = useState<BoothConfig>(DEFAULT_BOOTH_CONFIG);
   const [operatorOpen, setOperatorOpen] = useState(false);
