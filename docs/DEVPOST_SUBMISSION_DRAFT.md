@@ -56,3 +56,21 @@ Once you complete an iteration pass using **JetBrains Air + Junie** inside **Web
 - Re-verified with npm test (14/14) and npm run build (0 errors).
 - We did **not** fabricate .idea/ metadata. GUI project-open on this environment was blocked by the first-run User Agreement dialog; inspect + inspection artifacts are the honest evidence of JetBrains tool use.
 
+
+---
+
+## Ready-to-Paste Devpost Fields (FINAL)
+
+- **Title:** STRATUS RUSH
+- **Tagline:** A 60-second, zero-tutorial esports booth arcade mini-game with offline second-monitor live leaderboard and booth operator controls.
+- **Category:** Category 3 — Event Mini Game
+- **Repo URL:** https://github.com/marsforwill/stratus-rush
+- **Demo / Try-it URL:** https://marsforwill.github.io/stratus-rush/
+- **Second-monitor leaderboard:** https://marsforwill.github.io/stratus-rush/?view=leaderboard
+- **Demo video (local, upload to YouTube):** /workspace/hackathons/cloud9-jetbrains-minigame/docs/stratus-rush-demo.mp4 (118s, 1280x720 H.264/AAC, ~15MB; gitignored)
+- **Built with:** TypeScript, React 19, Vite, HTML Canvas, Web Audio API, localStorage, BroadcastChannel, Vitest, IntelliJ IDEA 2025.3 (headless inspect)
+
+### Submission checklist remaining for Mars / parent
+1. Upload docs/stratus-rush-demo.mp4 to YouTube (unlisted or public) and paste the YouTube URL into Devpost.
+2. Register / submit on https://cloud9.devpost.com/ (Category 3). Claim JetBrains trial email if needed for extra evidence.
+3. Optional: open the project once in WebStorm/IDEA on a desktop with EULA accepted to generate genuine .idea/ and push it — currently not fabricated; inspect JSON evidence is already in docs/jetbrains-inspect/.
